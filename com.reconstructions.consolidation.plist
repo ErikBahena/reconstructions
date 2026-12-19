@@ -17,12 +17,12 @@
     </array>
 
     <key>WorkingDirectory</key>
-    <string>/Users/erik/Developer/reconstructions/src</string>
+    <string>/path/to/reconstructions/src</string>
 
     <key>EnvironmentVariables</key>
     <dict>
         <key>PYTHONPATH</key>
-        <string>/Users/erik/Developer/reconstructions/src</string>
+        <string>/path/to/reconstructions/src</string>
     </dict>
 
     <key>RunAtLoad</key>
@@ -32,10 +32,10 @@
     <true/>
 
     <key>StandardOutPath</key>
-    <string>/Users/erik/.reconstructions/consolidation_daemon.log</string>
+    <string>/path/to/home/.reconstructions/consolidation_daemon.log</string>
 
     <key>StandardErrorPath</key>
-    <string>/Users/erik/.reconstructions/consolidation_daemon.log</string>
+    <string>/path/to/home/.reconstructions/consolidation_daemon.log</string>
 
     <key>ThrottleInterval</key>
     <integer>10</integer>

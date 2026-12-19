@@ -132,7 +132,8 @@ Reconstructions integrates with Claude Code via hooks that capture your workflow
 For continuous background consolidation outside Claude Code sessions:
 
 ```bash
-# Edit com.reconstructions.consolidation.plist with your paths, then:
+# In com.reconstructions.consolidation.plist, replace /path/to/reconstructions with the absolute path of your clone
+# and /path/to/home with your home directory (launchd does not expand ~ or $HOME), then:
 cp com.reconstructions.consolidation.plist ~/Library/LaunchAgents/
 launchctl load ~/Library/LaunchAgents/com.reconstructions.consolidation.plist
 ```
